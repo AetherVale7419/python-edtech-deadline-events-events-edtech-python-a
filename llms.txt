@@ -1,0 +1,19 @@
+# python-edtech-deadline-events-events-edtech-python-a
+
+> A small Python course delivery service that tracks deadline notices and delivery events.
+
+## What this repository proves
+
+User outcome: A focused typed workflow for deciding when to email a learner and reporting its delivery events.
+Use case: course-delivery-reporting
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `email.event.list`
+
+Infrai capabilities used: email.send, email.event.list
+Runnable entry points: `src/demo.py`
+Verification sources: `tests/test_course_delivery.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
